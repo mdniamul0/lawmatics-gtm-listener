@@ -1,0 +1,12 @@
+[
+  {
+    "event": "lawmatics_form_submit",
+    "form_type": "form",
+    "page_path": "/thank-you-webinar/"
+  },
+  {
+    "event": "lawmatics_booking_complete",
+    "form_type": "booking",
+    "page_path": "/thank-you-intro-call/"
+  }
+]
